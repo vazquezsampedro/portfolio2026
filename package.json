@@ -1,0 +1,37 @@
+{
+  "name": "@iamahmarfaraz/react-liquid-bg",
+  "version": "1.0.3",
+  "description": "High-performance WebGL liquid fluid background for React",
+  "main": "dist/index.cjs.js",
+  "module": "dist/index.esm.js",
+  "types": "module",
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "keywords": [
+    "react",
+    "webgl",
+    "fluid",
+    "liquid",
+    "background",
+    "shader",
+    "canvas"
+  ],
+  "author": "Ahmar Faraz",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.2",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "vite": "^7.3.0"
+  },
+  "scripts": {
+    "dev":"vite",
+    "build": "vite build",
+    "preview":"vite preview"
+  }
+}
